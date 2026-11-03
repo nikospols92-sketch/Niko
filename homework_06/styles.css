@@ -1,0 +1,43 @@
+/* Restyle recipe.html here. Don't change the HTML structure.
+   See the README for the full list of requirements.
+   Remember: edit -> save -> refresh the browser. */
+
+
+   body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: brown;
+      max-width: 500px;
+      margin: 0 auto;
+      line-height: 1.7;
+   }
+
+   h1 {
+      font-size: 34px;
+      font-style: italic;
+      color: darkgoldenrod;
+   }
+
+   h2 {
+      font-size: 26px;
+      font-style: oblique;
+      color: darkolivegreen;
+   }
+
+   .highlight {
+      background-color: burlywood;
+   }
+
+   #see {
+      text-align: end;
+   }
+
+   nav a {
+      color: black;
+   }
+
+   nav {
+      background-color: darkkhaki;
+      border: 2px solid darkred;
+      border-radius: 2px;
+      padding: 5px;
+   }
