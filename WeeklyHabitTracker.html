@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Habit Tracker</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Weekly Habit Tracker</h1>
+    <p>Aristotle said that we are what we repeatedly do. Therefore, by changing our habits, we can change ourselves.</p>
+  </header>
+
+  <main>
+
+    <section class="category" id="work">
+      <h2>Work</h2>
+
+      <h3>Work for others (for a living)</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Coffee shop</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <h3>Work for myself</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Project</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Writing a book</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <form class="add-habit">
+        <input type="text" id="new-work" required>
+        <button type="submit">Add habit</button>
+        <br>
+        <button type="button" class="delete-habit">Delete habit</button>
+      </form>
+    </section>
+
+    <section class="category" id="hobbies">
+      <h2>Hobbies</h2>
+
+      <h3>Sports and exercise</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Fighting sport</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Workout (gym)</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <h3>Reading (books, magazines, newspapers)</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Book</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <h3>Watching series and movies</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Series 1</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Series 2</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Series 3</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <form class="add-habit">
+        <input type="text" id="new-hobby" required>
+        <button type="submit">Add habit</button>
+        <br>
+        <button type="button" class="delete-habit">Delete habit</button>
+      </form>
+    </section>
+
+    <section class="category" id="skills">
+      <h2>New skills</h2>
+
+      <h3>Programming course</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">JavaScript</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <h3>Swedish language course</h3>
+      <ul class="habit-list">
+        <li class="habit">
+          <label><input type="checkbox" class="habit-select"> <span class="habit-name">Self-study book</span></label>
+          <label>Days <input type="number" class="days" min="0" max="7" step="1"></label>
+          <label>Hours <input type="number" class="hours" min="0" max="168" step="0.5"></label>
+        </li>
+      </ul>
+
+      <form class="add-habit">
+        <input type="text" id="new-skill" required>
+        <button type="submit">Add habit</button>
+        <br>
+        <button type="button" class="delete-habit">Delete habit</button>
+      </form>
+    </section>
+
+    <section id="reviews">
+      <h2>Reviews</h2>
+
+      <label for="week-start">Week starting</label>
+      <input type="date" id="week-start">
+      <button type="button" id="save-week">Save week</button>
+
+      <p>
+        <button type="button" class="review" data-months="1">Monthly review</button>
+        <button type="button" class="review" data-months="6">Six-monthly review</button>
+        <button type="button" class="review" data-months="12">Annual review</button>
+      </p>
+
+      <div id="statistics" aria-live="polite"></div>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>Change your habits, change yourself!</p>
+  </footer>
+
+</body>
+</html>
