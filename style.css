@@ -1,0 +1,156 @@
+/* 1. Colors: change them here and the whole page follows */
+:root {
+  --background: #f3f6f5;
+  --surface: #ffffff;
+  --text: #1f2d2b;
+  --muted: #5d6f6c;
+  --border: #d5dfdd;
+  --accent: #1f6f63;
+  --danger: #a33a3a;
+}
+
+/* 2. Page basics */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  max-width: 46rem;
+  margin: 0 auto;
+  padding: 2rem 1rem;
+  background: var(--background);
+  color: var(--text);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.5;
+}
+
+header,
+footer {
+  text-align: center;
+}
+
+header p,
+footer p {
+  color: var(--muted);
+}
+
+h1 {
+  margin-bottom: 0.25rem;
+  color: var(--accent);
+}
+
+/* 3. One card for each section */
+section {
+  margin-bottom: 1.5rem;
+  padding: 1.5rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+}
+
+h2 {
+  margin-top: 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid var(--accent);
+}
+
+h3 {
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
+  color: var(--muted);
+}
+
+/* 4. Habit rows: name on the left, days and hours on the right */
+.habit-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.habit {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  padding: 0.6rem 0;
+  border-bottom: 1px solid var(--border);
+}
+
+.habit label:first-child {
+  flex: 1;
+  min-width: 12rem;
+}
+
+/* 5. Inputs */
+input[type="text"],
+input[type="number"],
+input[type="date"] {
+  padding: 0.4rem 0.6rem;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  font: inherit;
+}
+
+input[type="number"] {
+  width: 5rem;
+}
+
+input[type="checkbox"] {
+  accent-color: var(--accent);
+}
+
+/* 6. Add and delete area */
+.add-habit {
+  margin-top: 1.25rem;
+  text-align: right;
+}
+
+.add-habit > label {
+  display: block;
+  font-weight: 600;
+}
+
+/* 7. Buttons */
+button {
+  margin-top: 0.4rem;
+  padding: 0.45rem 1rem;
+  border: 1px solid var(--accent);
+  border-radius: 6px;
+  background: var(--accent);
+  color: #ffffff;
+  font: inherit;
+  cursor: pointer;
+}
+
+button:hover {
+  filter: brightness(1.15);
+}
+
+button:focus-visible,
+input:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+
+.delete-habit {
+  background: transparent;
+  border-color: var(--danger);
+  color: var(--danger);
+}
+
+.review {
+  margin-right: 0.4rem;
+  background: transparent;
+  color: var(--accent);
+}
+
+/* 8. Small screens */
+@media (max-width: 500px) {
+  section {
+    padding: 1rem;
+  }
+
+  .habit label:first-child {
+    flex-basis: 100%;
+  }
+}
